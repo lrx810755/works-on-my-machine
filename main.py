@@ -3,6 +3,7 @@
 import os
 
 # The entry line: 133 characters, limit 200.
+# Verified locally: entry.txt matches LINE exactly, no trailing newline.
 # Written by this program to $MAKEFUN_OUTPUT_DIR/entry.txt, no trailing newline.
 LINE = "It works on my machine — but at 3 a.m. prod read the env var I never committed, because the demo laptop still has my .env from March."
 
